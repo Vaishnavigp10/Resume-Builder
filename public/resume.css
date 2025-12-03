@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #eceef7;
+}
+
+.resume-container {
+    display: flex;
+    width: 900px;
+    margin: 30px auto;
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 35px rgba(0,0,0,0.15);
+}
+
+/* LEFT SIDEBAR */
+.sidebar {
+    width: 28%;
+    background: #6a11cb;
+    background: linear-gradient(180deg, #6a11cb, #2575fc);
+    color: white;
+    padding: 25px;
+}
+
+.profile-name {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.profile-title {
+    font-size: 16px;
+    opacity: 0.9;
+    margin-bottom: 25px;
+}
+
+.sidebar-section h3 {
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.4);
+    padding-bottom: 5px;
+}
+
+.sidebar-section p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.sidebar-section ul {
+    padding-left: 20px;
+}
+
+.sidebar-section li {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+/* MAIN SECTION */
+.main-section {
+    width: 72%;
+    padding: 30px 40px;
+}
+
+.section-block {
+    margin-bottom: 30px;
+}
+
+.section-block h2 {
+    font-size: 18px;
+    color: #444;
+    border-left: 4px solid #6a11cb;
+    padding-left: 10px;
+    margin-bottom: 10px;
+}
+
+.section-block p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* EXPERIENCE + EDUCATION ENTRY */
+.entry {
+    margin-bottom: 15px;
+}
+
+.entry-title {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.entry-date {
+    font-size: 14px;
+    color: #777;
+}
+
+.entry-details {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* BUTTON */
+.download-btn {
+    background: #6a11cb;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.download-btn:hover {
+    opacity: 0.9;
+}
+
+/* PRINT (PDF) OPTIMIZATION */
+@media print {
+    .download-btn { display: none; }
+    body { background: white; }
+    .resume-container {
+        margin: 0;
+        width: 100%;
+        box-shadow: none;
+        border-radius: 0;
+    }
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <h1>Create a beautiful resume</h1>
+      <p>Fill details, preview, and download — quick and stylish.</p>
+    </header>
+
+    <section class="content">
+      <form id="resumeForm" class="form">
+        <h2>Personal</h2>
+        <input name="name" id="name" placeholder="Full Name" required>
+        <input name="title" id="title" placeholder="Job title (e.g. Frontend Developer)">
+        <input name="email" id="email" placeholder="Email">
+        <input name="phone" id="phone" placeholder="Phone">
+        <input name="location" id="location" placeholder="Location">
+        <textarea name="summary" id="summary" placeholder="Short summary/about you"></textarea>
+
+        <h2>Skills</h2>
+        <input name="skills" id="skills" placeholder="JavaScript, React, CSS">
+
+        <h2>Education (one per line: Institution | Degree | From - To)</h2>
+        <textarea name="education" id="education" placeholder="Ex: MIT | B.Tech CS | 2018 - 2022"></textarea>
+
+        <h2>Experience (one per line: Company | Role | From - To | Details)</h2>
+        <textarea name="experience" id="experience" placeholder="Ex: Google | SWE Intern | Jun 2023 - Aug 2023 | Worked on X"></textarea>
+
+        <div class="actions">
+          <button class="btn primary" type="submit">Save & Preview</button>
+          <button type="button" id="previewBtn" class="btn ghost">Preview only</button>
+        </div>
+
+        <div id="msg" class="msg"></div>
+      </form>
+
+      <aside id="previewCard" class="preview">
+        <div id="previewContent"><em>Preview will appear here</em></div>
+      </aside>
+    </section>
+
+    <footer class="footer">Made with ❤️ — Resume Builder</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Resume Preview</title>
+
+    <link rel="stylesheet" href="resume.css">
+</head>
+
+<body>
+    <div class="resume-container">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+            <div class="profile-section">
+                <div class="profile-name" id="p_name">Your Name</div>
+                <div class="profile-title" id="p_title">Your Title</div>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>CONTACT</h3>
+                <p id="p_email"></p>
+                <p id="p_phone"></p>
+                <p id="p_location"></p>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>SKILLS</h3>
+                <ul id="p_skills"></ul>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-section">
+
+            <section class="section-block">
+                <h2>PROFILE SUMMARY</h2>
+                <p id="p_summary"></p>
+            </section>
+
+            <section class="section-block">
+                <h2>EXPERIENCE</h2>
+                <div id="p_experience"></div>
+            </section>
+
+            <section class="section-block">
+                <h2>EDUCATION</h2>
+                <div id="p_education"></div>
+            </section>
+
+            <button class="download-btn" onclick="window.print()">Download as PDF</button>
+        </main>
+
+    </div>
+
+    <script src="resumeScript.js"></script>
+</body>
+</html>
